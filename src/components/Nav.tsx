@@ -83,14 +83,6 @@ export function Nav({ onFastLane, home = true }: { onFastLane?: () => void; home
         </nav>
 
         <div className="flex shrink-0 items-center gap-2.5">
-          <a
-            href={PROFILE.links.cv}
-            download="Qazi_Noorul_Mateen_CV.pdf"
-            className="hidden whitespace-nowrap rounded-full border border-hairline px-4 py-2 text-xs font-medium transition-transform duration-150 hover:bg-white/5 active:scale-[0.97] lg:inline-block"
-            style={{ transitionTimingFunction: 'var(--ease-out)' }}
-          >
-            Download CV
-          </a>
           {onFastLane ? (
             <button
               onClick={onFastLane}
@@ -161,14 +153,6 @@ export function Nav({ onFastLane, home = true }: { onFastLane?: () => void; home
                 Blog
               </Link>
               <div className="mt-3 flex gap-3 px-3">
-                <a
-                  href={PROFILE.links.cv}
-                  download="Qazi_Noorul_Mateen_CV.pdf"
-                  onClick={() => setMenuOpen(false)}
-                  className="flex-1 rounded-full border border-hairline px-4 py-2.5 text-center text-sm font-medium"
-                >
-                  Download CV
-                </a>
                 <a
                   href={`mailto:${PROFILE.email}`}
                   onClick={() => setMenuOpen(false)}

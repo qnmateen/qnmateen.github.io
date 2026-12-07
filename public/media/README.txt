@@ -23,9 +23,6 @@ Section 4 — Frontier (Founder)
   mindgaps.jpg            MindGaps: product & brand
   vgenomics.jpg           Vgenomics: rare-disease platform
 
-Resume
-  cv.pdf                  Your CV (Download CV button in the header)
-
 Notes
 - Landscape ~16:9 works best (frames are 16:9). Keep files reasonable (< ~3 MB images, < ~15 MB video).
 - Wrong name = frame stays a placeholder. Rename to match exactly (lowercase).

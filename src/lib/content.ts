@@ -18,7 +18,6 @@ export const PROFILE = {
     linkedin: 'https://www.linkedin.com/in/qnmateen',
     scholar: 'https://scholar.google.com/citations?user=ACRY-TsAAAAJ&hl=en',
     paper: 'https://www.science.org/doi/10.1126/sciadv.adt3803',
-    cv: '/media/cv-9c1f7b3e.pdf', // unguessable name; save your CV here. Gated by CvGate code.
   },
 };
 

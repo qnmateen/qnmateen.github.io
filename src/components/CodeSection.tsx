@@ -46,7 +46,7 @@ export function CodeSection() {
           </h2>
           <p className="mt-4 max-w-2xl text-fg-mute">
             Public repositories behind the research and the tools. Most of my day-to-day lives in private production
-            repos — Heyliaa &amp; ARVO at MarkiTech, and MindGaps — reflected in the activity below.
+            repos — Heyliaa and clinic scheduling automation at MarkiTech, and MindGaps — reflected in the activity below.
           </p>
         </Reveal>
 

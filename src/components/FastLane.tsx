@@ -50,15 +50,6 @@ export function FastLane({ open, onClose }: { open: boolean; onClose: () => void
             </div>
 
             <div className="mt-7 flex flex-wrap gap-3">
-              <a
-                href={PROFILE.links.cv}
-                download="Qazi_Noorul_Mateen_CV.pdf"
-                onClick={onClose}
-                className="rounded-full bg-accent px-5 py-2.5 text-sm font-semibold text-black transition-transform duration-150 active:scale-[0.97]"
-                style={{ transitionTimingFunction: 'var(--ease-out)' }}
-              >
-                Download CV
-              </a>
               <a href={`mailto:${PROFILE.email}`} className="rounded-full border border-hairline px-5 py-2.5 text-sm font-medium transition-transform duration-150 hover:bg-white/5 active:scale-[0.97]" style={{ transitionTimingFunction: 'var(--ease-out)' }}>
                 Contact
               </a>
